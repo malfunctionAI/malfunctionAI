@@ -1,6 +1,6 @@
 Founder at [@koodikiht](https://github.com/koodikiht) (`KoodiKiht OÜ`, Tallinn). I build MIT-licensed offline CLIs for EU regulatory and supply-chain verification (CRA, EAA / EN 301 549, NIS2) plus open-weight legal compliance models.
 
-Active repositories live under [github.com/koodikiht](https://github.com/koodikiht): [`bundle-provenance`](https://github.com/koodikiht/bundle-provenance) (`v0.1.0`), [`axtree-audit`](https://github.com/koodikiht/axtree-audit) (`v0.1.0`), and [`lovdata-cascade`](https://github.com/koodikiht/lovdata-cascade).
+Active repositories live under [github.com/koodikiht](https://github.com/koodikiht): [`bundle-provenance`](https://github.com/koodikiht/bundle-provenance) (`v0.2.1`), [`axtree-audit`](https://github.com/koodikiht/axtree-audit) (`v0.2.1`), and [`lovdata-cascade`](https://github.com/koodikiht/lovdata-cascade). Both CLIs ship on npm (`npx bundle-provenance`, `npx axtree-audit`) and Homebrew ([`koodikiht/homebrew-tap`](https://github.com/koodikiht/homebrew-tap)).
 
 Recent upstream fixes caught by those scanners:
 
